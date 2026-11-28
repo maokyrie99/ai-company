@@ -1,0 +1,11 @@
+{
+  "file_ja": "人の手帖",
+  "file_en": "The-People-Journal",
+  "sub_ja": "三十日、ひとりずつ思い出す",
+  "sub_en": "Thirty days of remembering the people in your life",
+  "intro_ja": ["一日にひとつ、問いを読みます。", "思い浮かんだ人のことを、数行だけ書きとめてください。名前でも、横顔でも、ひと言でも構いません。書けない日は、空白のままで。", "正しい答えはありません。あるのは、その日に思い出した人だけです。", "三十日後、最初のページに戻ってみてください。"],
+  "intro_en": ["Read one question each day.", "Write a few lines about whoever comes to mind — a name, a face, a single remembered word. On days when no one comes, leave the page empty.", "There are no right answers — only the person you remembered, on that day.", "After thirty days, return to the first page."],
+  "end_ja": "いちばん心に残った人と、その理由。",
+  "end_en": "The person who stayed with me most, and why.",
+  "sample": 14
+}
